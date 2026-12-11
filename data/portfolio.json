@@ -109,17 +109,18 @@
       "link": "https://youtu.be/3Pla4uVEEgU"
     },
     {
-      "title": "Drivora",
-      "description": "A group project for ITE 18: a vehicle rental backend built with Node.js and Express using JSON file storage. It includes vehicle and rental CRUD, user registration and login, an audit logging service, an XML report export and a backup script.",
+      "title": "GoMo",
+      "description": "A group project for ITE 18: a vehicle rental system with a Laravel (PHP) API, an SQLite database and a Next.js frontend. Renters can register, request and pay for rentals; staff and managers approve rentals and manage vehicles; and managers can view revenue, usage and rental history reports. Access is controlled by manager, staff and renter roles.",
       "image": "images/project3.jpg",
-      "imageAlt": "Drivora Vehicle Rental logo",
+      "imageAlt": "GoMo Vehicle Rental System title image",
       "technologies": [
-        "Node.js",
-        "Express",
-        "JavaScript",
-        "JSON"
+        "Laravel",
+        "PHP",
+        "Next.js",
+        "React",
+        "SQLite"
       ],
-      "link": "https://github.com/shainamedelpaguya-pixel/drivora-vehicle-rental"
+      "link": "https://github.com/shainamedelpaguya-pixel/ITE18FINAL"
     }
   ]
 }
