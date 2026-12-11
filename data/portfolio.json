@@ -2,26 +2,32 @@
   "personalInfo": {
     "name": "Shaina Medel C. Paguya",
     "title": "BSIT Student",
-    "tagline": "To be added.",
+    "tagline": "A BSIT student who enjoys learning and exploring new things.",
     "school": "Caraga State University",
     "college": "College of Computing and Information Sciences",
     "section": "AIBR1",
     "yearLevel": "4th Year",
     "email": "shainamedelpaguya@gmail.com",
     "profileImage": "images/profile.jpg",
-    "profileImageAlt": "Portrait photo of Shaina Medel C. Paguya",
+    "profileImageAlt": "Portrait photo of Shaina Medel C. Paguya smiling, wearing a black blazer",
     "ctaText": "View my projects",
     "ctaLink": "#projects"
   },
   "about": {
     "paragraphs": [
-      "To be added."
+      "I am a fourth-year Bachelor of Science in Information Technology student at Caraga State University, College of Computing and Information Sciences.",
+      "I enjoy learning how software is designed and built, from programming and databases to user interfaces. I like working with others on class projects, paying attention to details, and learning new tools along the way."
     ],
     "interests": [
-      "To be added."
+      "Creative projects",
+      "Entrepreneurship",
+      "Game-based learning",
+      "Design and visual layouts"
     ],
     "goals": [
-      "To be added."
+      "Graduate",
+      "Grow in a career that mixes creativity and technology",
+      "Keep building things that help people learn"
     ]
   },
   "socialLinks": [
@@ -81,24 +87,38 @@
       "title": "Calculator (Lab Activity)",
       "description": "A class lab activity: a basic calculator built with HTML, CSS and JavaScript. It supports the four basic operations and chained calculations, shows the full expression while typing, displays an error on division by zero, and includes a +/- button as the challenge feature.",
       "image": "images/project1.jpg",
-      "imageAlt": "Screenshot of the Calculator lab activity",
-      "technologies": ["HTML", "CSS", "JavaScript"],
+      "imageAlt": "Screenshot of the Calculator lab activity showing the expression 18 × 3 + 8 above the current entry, with number, operator, clear, equals and +/- buttons",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
       "link": "https://github.com/shainamedelpaguya-pixel/calculator-lab"
     },
     {
       "title": "CodeQuest",
       "description": "A Unity-based 2D top-down RPG for teaching C programming, with a seven-region boss system aligned with Bloom's Taxonomy and a regex-based code assessment engine. Capstone project completed as a pair and successfully defended.",
       "image": "images/project2.jpg",
-      "imageAlt": "Screenshot of CodeQuest, a 2D top-down RPG for learning C programming",
-      "technologies": ["Unity", "C#", "SQLite", "Game Design"],
+      "imageAlt": "Screenshot of the CodeQuest New Game screen, where the player enters a student name and ID number, over a pixel-art fantasy landscape",
+      "technologies": [
+        "Unity",
+        "C#",
+        "SQLite",
+        "Game Design"
+      ],
       "link": "https://github.com/shainamedelpaguya-pixel/codequest"
     },
     {
       "title": "Drivora",
       "description": "A group project for ITE 18: a vehicle rental backend built with Node.js and Express using JSON file storage. It includes vehicle and rental CRUD, user registration and login, an audit logging service, an XML report export and a backup script.",
       "image": "images/project3.jpg",
-      "imageAlt": "Preview image of Drivora, a vehicle rental backend project",
-      "technologies": ["Node.js", "Express", "JavaScript", "JSON"],
+      "imageAlt": "Drivora Vehicle Rental logo",
+      "technologies": [
+        "Node.js",
+        "Express",
+        "JavaScript",
+        "JSON"
+      ],
       "link": "https://github.com/shainamedelpaguya-pixel/drivora-vehicle-rental"
     }
   ]
