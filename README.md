@@ -35,7 +35,7 @@ No frameworks or libraries are used.
 ## Folder structure
 
 ```
-.
+Paguya_Shaina_AIBR1/
 ├── index.html              # Page structure only (empty placeholders)
 ├── README.md
 ├── data/
@@ -44,19 +44,11 @@ No frameworks or libraries are used.
 │   └── style.css
 ├── js/
 │   └── script.js           # fetch, rendering and interactive features
-├── images/
-│   ├── profile.jpg
-│   ├── project1.jpg
-│   ├── project2.jpg
-│   └── project3.jpg
-├── projects/
-│   └── calculator/         # Calculator lab activity
-│       ├── index.html
-│       ├── style.css
-│       └── script.js
-└── screenshots/
-    ├── desktop.png
-    └── mobile.png
+└── images/
+    ├── profile.jpg
+    ├── project1.jpg
+    ├── project2.jpg
+    └── project3.jpg
 ```
 
 ## How to add a project
@@ -87,13 +79,3 @@ The JSON must stay valid: use double quotes, no comments and no trailing commas.
 
 - VS Code: right-click `index.html` and choose **Open with Live Server**, or
 - Python: run `python -m http.server` in this folder and open http://localhost:8000
-
-## Screenshots
-
-### Desktop
-
-![Desktop view of the portfolio](screenshots/desktop.png)
-
-### Mobile
-
-![Mobile view of the portfolio](screenshots/mobile.png)

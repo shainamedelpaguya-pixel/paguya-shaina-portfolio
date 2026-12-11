@@ -83,7 +83,7 @@
       "image": "images/project1.jpg",
       "imageAlt": "Screenshot of the Calculator lab activity",
       "technologies": ["HTML", "CSS", "JavaScript"],
-      "link": "projects/calculator/index.html"
+      "link": "https://github.com/shainamedelpaguya-pixel/calculator-lab"
     },
     {
       "title": "CodeQuest",
